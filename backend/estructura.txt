@@ -1,0 +1,28 @@
+supermercado-backend/
+│── node_modules/
+│── src/
+│   ├── models/            # Definición de tablas
+│   │   ├── index.js       # Conexión Sequelize
+│   │   ├── user.js
+│   │   ├── category.js
+│   │   ├── product.js
+│   │   ├── order.js
+│   │   └── orderItem.js
+│   ├── controllers/       # Lógica de negocio
+│   │   ├── auth.controller.js
+│   │   ├── product.controller.js
+│   │   └── order.controller.js
+│   │   └── category.controller.js
+│   ├── middleware/        # JWT, roles, subida de imágenes
+│   │   ├── auth.middleware.js
+│   │   └── upload.middleware.js
+│   ├── routes/            # Endpoints Express
+│   │   ├── auth.routes.js
+│   │   ├── products.routes.js
+│   │   └── orders.routes.js
+│   │   └── category.routes.js
+│── uploads
+│── db.js              # Inicializar Sequelize
+│── server.js          # Servidor Express
+│── .env
+│── package.json

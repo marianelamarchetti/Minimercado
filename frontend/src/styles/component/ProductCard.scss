@@ -1,0 +1,207 @@
+.product-card {
+  background: linear-gradient(180deg, #ffffff 0%, #f9f9f9 100%);
+  border-radius: 1rem; 
+  box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.08);
+  padding: 1.5rem; 
+  width: 14rem; 
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.3s ease;
+
+  position: relative;
+  overflow: hidden;
+
+  &:hover {
+    transform: translateY(-0.4rem);
+    box-shadow: 0 0.75rem 1.25rem rgba(0, 0, 0, 0.15);
+  }
+
+  &.promo::before {
+    content: "🔥 PROMO";
+    position: absolute;
+    top: 0.75rem;
+    left: -2.5rem;
+    background-color: #ff4d4d;
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.75rem;
+    padding: 0.25rem 2.5rem;
+    transform: rotate(-35deg);
+    box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.2);
+    letter-spacing: 0.05rem;
+  }
+
+  img {
+    width: 6rem; 
+    height: 6rem;
+    object-fit: contain;
+    margin-bottom: 1rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.125rem 0.75rem rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: scale(1.08);
+    }
+  }
+
+  h3 {
+    font-size: 1rem; 
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 0.25rem;
+  }
+
+  p {
+    font-size: 0.9rem; 
+    font-weight: 600;
+    color: #302e2e; 
+    margin-bottom: 1rem;
+  }
+
+  button {
+    background-color: #ff4d4d;
+    color: #fff;
+    border: none;
+    border-radius: 1.5rem;
+    padding: 0.6rem 1.25rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 0.03rem;
+    transition: all 0.25s ease;
+
+    &:hover {
+      background-color: #e60000;
+      transform: scale(1.07);
+      box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.2);
+    }
+
+    &:active {
+      transform: scale(0.95);
+    }
+  }
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2.5rem;
+}
+
+/*==============================
+    MEDIA QUERIES
+  ============================== */
+
+/* Tablets y móviles grandes */
+@media (max-width: 768px) {
+  .product-card {
+    width: 12rem; 
+    padding: 1.25rem; 
+
+    img {
+      width: 5.5rem;
+      height: 5.5rem;
+    }
+
+    h3 {
+      font-size: 0.95rem;
+    }
+
+    p {
+      font-size: 0.875rem;
+    }
+
+    button {
+      padding: 0.55rem 1.1rem;
+      font-size: 0.825rem;
+    }
+
+    &.promo::before {
+      font-size: 0.7rem;
+      padding: 0.2rem 2rem;
+    }
+  }
+
+  .product-grid {
+    gap: 1.5rem;
+    padding: 2rem;
+  }
+}
+
+/* Móviles medianos */
+@media (max-width: 500px) {
+  .product-card {
+    width: 10.5rem; 
+    padding: 1rem;
+
+    img {
+      width: 5rem;
+      height: 5rem;
+    }
+
+    h3 {
+      font-size: 0.9rem;
+    }
+
+    p {
+      font-size: 0.8rem;
+    }
+
+    button {
+      padding: 0.5rem 1rem;
+      font-size: 0.8rem;
+    }
+
+    &.promo::before {
+      font-size: 0.65rem;
+      padding: 0.2rem 1.8rem;
+    }
+  }
+
+  .product-grid {
+    gap: 1.2rem;
+    padding: 1.5rem;
+  }
+}
+
+/* Moviles chicos*/
+@media (max-width: 360px) {
+  .product-card {
+    width: 9rem; 
+    padding: 0.8rem;
+
+    img {
+      width: 4.5rem;
+      height: 4.5rem;
+    }
+
+    h3 {
+      font-size: 0.85rem;
+    }
+
+    p {
+      font-size: 0.75rem;
+    }
+
+    button {
+      padding: 0.45rem 0.9rem;
+      font-size: 0.75rem;
+    }
+
+    &.promo::before {
+      font-size: 0.6rem;
+      padding: 0.15rem 1.5rem;
+    }
+  }
+
+  .product-grid {
+    gap: 1rem;
+    padding: 1rem;
+  }
+}

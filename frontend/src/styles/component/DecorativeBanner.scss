@@ -1,0 +1,66 @@
+.promo-section {
+  background: linear-gradient(135deg, #f9fafc 0%, #eef3f9 100%);
+  padding: 2rem 0 2rem 7rem;
+  text-align: left;
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+
+  .promo-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1b1a1a;
+    margin: 0;
+  }
+
+  .promo-subtitle {
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #555;
+    margin: 0 0 0.5rem 0;
+  }
+
+/*==============================
+    MEDIA QUERIES
+  ============================== */
+
+/* Tablets y móviles grandes */
+  @media (max-width: 768px) {
+    padding: 2rem 2rem;
+    text-align: center;
+
+    .promo-title {
+      font-size: 1.8rem;
+    }
+
+    .promo-subtitle {
+      font-size: 1.1rem;
+    }
+  }
+
+/* Móviles medianos */
+  @media (max-width: 500px) {
+    padding: 1.5rem 1.5rem;
+    text-align: center;
+
+    .promo-title {
+      font-size: 1.6rem;
+    }
+
+    .promo-subtitle {
+      font-size: 1rem;
+    }
+  }
+
+/* Móviles pequeños */
+  @media (max-width: 360px) {
+    padding: 1rem;
+    text-align: center;
+
+    .promo-title {
+      font-size: 1.4rem;
+    }
+
+    .promo-subtitle {
+      font-size: 0.9rem;
+    }
+  }
+}

@@ -1,0 +1,59 @@
+minimercado-frontend/
+├─ public/
+├─ src/
+│   └─ assets/
+│   └─ styles/
+│   |   ├─ component.scss/
+|   |   |   ├─AdminCategories.scss
+|   |   |   ├─AdminOrder.scss
+|   |   |   ├─AdminProducts.scss
+|   |   |   ├─CartModal.scss
+|   |   |   ├─ConfirmationModal.scss
+|   |   |   ├─DecorativeModal.scss
+|   |   |   ├─footer.scss
+|   |   |   ├─Gallery.scss
+|   |   |   ├─GenericModal.scss
+|   |   |   ├─Header.scss
+|   |   |   ├─navbar.scss
+|   |   |   ├─ProductCard.scss
+|   |   |   ├─PromoCard.scss
+|   |   |   ├─specialPromoCard.scss
+|   |   |   └─topbar.scss
+│   │   └─ page.scss/
+|   |       ├─AdminHome.scss
+|   |       ├─Login.scss
+|   |       └─Register.scss
+│   ├─ components/
+|   |       ├─AdminCategories.scss
+|   |       ├─AdminOrder.scss
+|   |       ├─AdminProducts.scss
+|   |       ├─CartModal.scss
+|   |       ├─ConfirmationModal.scss
+|   |       ├─DecorativeModal.scss
+|   |       ├─footer.scss
+|   |       ├─Gallery.scss
+|   |       ├─GenericModal.scss
+|   |       ├─Header.scss
+|   |       ├─navbar.scss
+|   |       ├─ProductCard.scss
+|   |       ├─PromoCard.scss
+|   |       ├─specialPromoCard.scss
+|   |       └─topbar.scss
+│   ├─ context/
+│   │   └─ AuthContext.jsx
+│   │   └─ CartContext.jsx
+│   ├─ pages/
+│   │   ├─ Login.jsx
+│   │   ├─ Register.jsx
+│   │   ├─ UserHome.jsx
+│   │   ├─ CategoryPage.jsx
+│   │   ├─ SearchResults.jsx
+│   │   └─ AdminHome.jsx
+│   ├─ services/
+│   │   └─ api.js
+│   ├─ App.jsx
+│   └─ main.jsx
+├─ index.html
+├─ package.json
+└─ vite.config.js
+└─ node_modules

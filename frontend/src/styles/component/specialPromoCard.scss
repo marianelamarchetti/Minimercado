@@ -1,0 +1,138 @@
+.special-promo-card {
+  margin: 2rem auto 0 auto;
+  position: relative;
+  width: 40rem; 
+  height: 18rem; 
+  border-radius: 1rem;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-family: 'Montserrat', sans-serif;
+  box-shadow: 0 0.7rem 1.5rem rgba(0, 0, 0, 0.3);
+
+  &:before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6); 
+    z-index: 0;
+  }
+
+  .special-promo-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+
+    .promo-main-text {
+      font-size: 3.5rem; 
+      font-weight: 800;
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+
+    .promo-subtext {
+      font-size: 1.5rem; 
+      font-weight: 500;
+    }
+
+    .promo-button {
+      margin-top: 1.5rem;
+      padding: 0.6rem 1.5rem;
+      background-color: #ff3b3b;
+      color: #fff;
+      border: none;
+      border-radius: 2rem;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      width: max-content;
+      box-shadow: 0 0.3rem 0.6rem rgba(0, 0, 0, 0.2);
+      transition: transform 0.2s ease;
+
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+  }
+
+/*==============================
+    MEDIA QUERIES
+  ============================== */
+
+/* Tablets y móviles grandes */
+  @media (max-width: 768px) {
+    width: 90%;
+    height: 16rem;
+    padding: 2rem;
+
+    .special-promo-content {
+      .promo-main-text {
+        font-size: 2.8rem;
+      }
+
+      .promo-subtext {
+        font-size: 1.3rem;
+      }
+
+      .promo-button {
+        font-size: 0.95rem;
+        padding: 0.5rem 1.2rem;
+      }
+    }
+  }
+
+/* Móviles medianos */
+  @media (max-width: 500px) {
+    width: 90%;
+    height: 14rem;
+    padding: 1.5rem;
+
+    .special-promo-content {
+      gap: 0.4rem;
+
+      .promo-main-text {
+        font-size: 2.2rem;
+      }
+
+      .promo-subtext {
+        font-size: 1.1rem;
+      }
+
+      .promo-button {
+        font-size: 0.9rem;
+        padding: 0.45rem 1rem;
+      }
+    }
+  }
+
+/* Moviles pequeños */
+  @media (max-width: 360px) {
+    width: 85%;
+    height: 12rem;
+    padding: 1.2rem;
+
+    .special-promo-content {
+      gap: 0.3rem;
+
+      .promo-main-text {
+        font-size: 1.8rem;
+      }
+
+      .promo-subtext {
+        font-size: 1rem;
+      }
+
+      .promo-button {
+        font-size: 0.85rem;
+        padding: 0.4rem 0.9rem;
+      }
+    }
+  }
+}
